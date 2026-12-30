@@ -22,6 +22,10 @@ npm run preview
 
 The production files are generated in `dist/`.
 
+## GitHub Pages
+
+In the repository settings, open **Pages** and select **GitHub Actions** as the source. Push to `main` to build and deploy automatically, or run **Deploy to GitHub Pages** from the Actions tab. The deployment URL appears in the workflow run after deployment.
+
 ## Editing the site
 
 - Vehicle categories and models are in `src/vehicles.js`.

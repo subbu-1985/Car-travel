@@ -166,7 +166,7 @@ function Fleet({ onSelect }) {
         return <article className="car-card" key={vehicle.name}>
           <div className={'car-image photo-image' + (vehicle.name === 'Mahindra Marazzo' ? ' contain-photo' : '')}>
             <span className="category">{vehicle.category}</span>
-            {photo ? <img src={photo.file} alt={vehicle.name} loading="lazy" /> :
+            {photo ? <img src={import.meta.env.BASE_URL + photo.file.replace(/^\//, '')} alt={vehicle.name} loading="lazy" /> :
               <div className="photo-placeholder"><Icon name="car" /><span>Photo pending</span></div>}
           </div>
           <div className="card-content">

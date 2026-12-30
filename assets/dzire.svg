@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 335">
+<defs>
+ <linearGradient id="body" x1=".2" x2=".5" y2="1"><stop stop-color="#fff"/><stop offset=".34" stop-color="#e7ebec"/><stop offset=".58" stop-color="#aab4ba"/><stop offset=".72" stop-color="#e4e9e9"/><stop offset="1" stop-color="#929da4"/></linearGradient>
+ <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#8499a3"/><stop offset=".38" stop-color="#405668"/><stop offset=".7" stop-color="#1c2b37"/><stop offset="1" stop-color="#445860"/></linearGradient>
+ <linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#9daab1"/><stop offset=".56" stop-color="#f7fbfc"/><stop offset="1" stop-color="#74818a"/></linearGradient>
+ <radialGradient id="tire"><stop stop-color="#67727a"/><stop offset=".58" stop-color="#283139"/><stop offset=".77" stop-color="#161d23"/><stop offset="1" stop-color="#30383d"/></radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#111a24" stop-opacity=".65"/><stop offset="1" stop-color="#111a24" stop-opacity="0"/></radialGradient>
+ <g id="wheel"><circle r="42" fill="url(#tire)"/><circle r="28" fill="#a7b1b7" stroke="#68747d" stroke-width="2"/><circle r="23" fill="#37444d"/>
+ <g fill="#c5ced1" stroke="#87959b"><path id="spoke" d="M-4-5l-5-18 8-2 5 19z"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g><circle r="7" fill="#c1c9cc" stroke="#6e797f"/></g>
+</defs>
+<ellipse cx="362" cy="291" rx="352" ry="34" fill="url(#shadow)"/>
+<path d="M29 215q8-26 39-38l103-34 69-60q35-29 95-31l93-5q62 0 101 25l77 54 62 8q24 2 31 23l10 51-9 39-46 15-344 22-168-5-67-21-35-20z" fill="url(#body)" stroke="#818e96" stroke-width="2"/>
+<path d="M176 143l69-59q32-27 89-31l93-6q62 0 102 26l75 53-238 19z" fill="#e4e9e9" stroke="#aab4b8" stroke-width="2"/>
+<path d="M199 139l55-51q27-22 79-27l59-5-40 71z" fill="url(#glass)" stroke="#45545e" stroke-width="4"/>
+<path d="M210 130l56-43 50-17 39-5-91 59z" fill="#a6b6be" opacity=".24"/>
+<path d="M370 125l39-70 23-2q53 0 91 24l64 46z" fill="url(#glass)" stroke="#44535b" stroke-width="4"/>
+<path d="M450 56l-14 66m73-51 20 55" stroke="#263640" stroke-width="8"/>
+<path d="M463 63l-14 55 55-48z" fill="#9eb0b9" opacity=".2"/>
+<path d="M43 194q56-34 133-49l176-17-87 51-111 28z" fill="url(#body)" stroke="#a4afb4" stroke-width="2"/>
+<path d="M65 184l110-34 119-14-89 28z" fill="#fff" opacity=".6"/>
+<path d="M265 179l89-48 243-7 70 14 18 18 8 43-68 12-275 21-93 11z" fill="url(#body)" stroke="#99a5aa" stroke-width="1.5"/>
+<path d="M282 183l77-43 239-12 62 12-301 12z" fill="#f7faf9" opacity=".8"/>
+<path d="M357 150l-7 75m96-93 5 91m88-94 15 83" fill="none" stroke="#849199" stroke-width="2"/>
+<path d="M260 244l92-14 326-32-5 17-320 36-101 16z" fill="#a8b2b7"/>
+<path d="M261 258l92-14 320-34" fill="none" stroke="#eef2f2" stroke-width="4"/>
+<g fill="url(#chrome)" stroke="#7b878e"><rect x="393" y="147" width="28" height="7" rx="3" transform="rotate(-3 393 147)"/><rect x="523" y="142" width="26" height="7" rx="3"/></g>
+<path d="M311 139q15-16 35-15l15 6-5 13-29 4z" fill="url(#body)" stroke="#75838c" stroke-width="2"/>
+<path d="M32 210l52-20 91 16 82-28-6 61-27 36-140 7-47-20-13-23z" fill="url(#body)" stroke="#87939a" stroke-width="2"/>
+<path d="M47 208l40-10 86 13 65-23-17 38-53 24-82-5-41-18z" fill="#243039" stroke="url(#chrome)" stroke-width="5"/>
+<path d="M50 213l38 12 80 10 57-22m-170 13 34 10 76 10 48-21" fill="none" stroke="url(#chrome)" stroke-width="4"/>
+<path d="M40 198l45-11 46 10 31 11-7 10-72-9-42 3zM175 202l68-29 23-3-10 19-71 28-13-2z" fill="#e4eff1" stroke="#83929a" stroke-width="2"/>
+<path d="M181 208l64-27 13-5-8 10-64 27z" fill="#a9c6d3"/>
+<ellipse cx="128" cy="226" rx="10" ry="8" fill="url(#chrome)" stroke="#69777f" stroke-width="2"/>
+<path d="M35 249l45 16 93 7 63-25-13 23-45 16-92-4-44-17z" fill="#9ba6ac"/>
+<path d="M80 267l86 8 19-5-4 11-94-3z" fill="#27343e"/>
+<path d="M100 260l50 4v15l-50-4z" fill="#202d38"/><text x="125" y="272" font-family="Arial,sans-serif" font-size="9" font-weight="bold" text-anchor="middle" fill="#e1e4e5">DZIRE</text>
+<path d="M218 266q-1-53 43-57 43-4 52 48l-3 15zM591 228q0-47 35-52 34-5 44 37l-2 22z" fill="#343d43"/>
+<use href="#wheel" transform="translate(267 259)"/><use href="#wheel" transform="translate(630 220) scale(.78 .92)"/>
+<path d="M681 151l13 9 5 24-13-3z" fill="#a64a40"/>
+<path d="M246 82q34-28 88-30l92-5q60 0 100 25" fill="none" stroke="#f7faf9" stroke-width="4"/>
+</svg>

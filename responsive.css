@@ -94,8 +94,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .drive-player :is(.drive, .spin, .city, .trees, .posts, .rail, .far, .road, .near, .body, .shadow, .camera, .shine, .streak) {
-    animation: none !important;
-  }
   .expanded-fleet .car-card { animation: none; }
 }
